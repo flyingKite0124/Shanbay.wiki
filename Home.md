@@ -9,7 +9,7 @@ URL : /customer/index
 实现方式 : get
 模板变量 :
 issigned:Boolean变量
-user:单个user对象(在issigned为True时存在)
+customer:单个costumer对象(在issigned为True时存在)
 restaurants["open"]:所有正在营业中restaurant对象列表
 restaurants["close"]:所有正在休业中restaurant对象列表
 
@@ -60,7 +60,7 @@ rest_id
 在当前页面使用cookie实现购物车功能，可以在页面加载后用js加载购物车内容
 模板变量 :
 issigned:Boolean变量
-user:单个user对象(在issigned为True时存在)
+costumer:单个customer对象(在issigned为True时存在)
 restaurant:当前餐厅对象
 dishes:当前餐厅所有菜品对象
 
@@ -87,7 +87,7 @@ order_id
 生成url格式如 /checkorder?order_id=3
 
 模板变量:
-user:单个user对象
+customer:单个customer对象
 order:单个订单对象
 order_dishes:订单下菜品对象
 addresses:收货地址列表（已过滤删除的）
@@ -139,7 +139,7 @@ dishes:满足要求的菜品列表
 URL : /customer/profile
 实现方式 : get
 模板变量 :
-user:单个用户的对象
+customer:单个用户的对象
 orders:该用户所有订单的对象
 order_dishes[order_id]:针对每个订单id索引的订单菜品对象列表
 addresses:该用户所有收货地址（已过滤删除的）
@@ -215,7 +215,7 @@ password
 restaurant_name
 introduction
 address
-classification
+//classification
 传出参数 :
 result:{"success","fail"}
 
@@ -256,7 +256,7 @@ restaurant_name
 phone
 introduction
 address
-classification
+//classification
 传出参数 :
 result:{"success","fail"}
 

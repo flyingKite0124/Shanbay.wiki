@@ -355,5 +355,6 @@ PAYED=2; 已付款的(商家待接单的)
 ACCEPTED=3; 商家已接单的
 SENT=4; 已送出的
 FINISHED=5; 已完成的
+CANCELLED=6; 已取消的
 }
 ```

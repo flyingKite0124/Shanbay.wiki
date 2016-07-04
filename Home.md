@@ -172,7 +172,7 @@ URL : /customer/comment
 数据格式 : json
 传入参数 :
 order_id
-order_dishes[number][{"dish_id","grade","comment"}]
+order_dishes[number][{"order_dish_id","grade","comment"}]
 传出参数 :
 result:{"success","fail"}
 
